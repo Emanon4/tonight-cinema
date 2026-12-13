@@ -4,8 +4,8 @@
   "compatibility_date": "2026-09-20",
   "vars": {
     "ALLOWED_ORIGIN": "https://emanon4.github.io",
-    "CATALOG_VERSION": "38766fe811c6eda4",
-    "CATALOG_COUNT": 9887
+    "CATALOG_VERSION": "94c6a25d54349840",
+    "CATALOG_COUNT": 9971
   },
   "ai": {
     "binding": "AI"

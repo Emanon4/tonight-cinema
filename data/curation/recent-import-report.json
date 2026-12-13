@@ -1,0 +1,524 @@
+{
+  "generatedAt": "2026-12-13T17:36:03.434Z",
+  "since": "2025-06-14",
+  "gate": {
+    "movie": {
+      "rating": 7,
+      "votes": 100
+    },
+    "series": {
+      "rating": 7.5,
+      "votes": 100
+    }
+  },
+  "previousCount": 9887,
+  "total": 9971,
+  "added": [
+    {
+      "id": "tmdb-1263337",
+      "title": "野兽之心",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1058424",
+      "title": "希望",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1288445",
+      "title": "怒之杀",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1291595",
+      "title": "潜伏6",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1384216",
+      "title": "末世行者",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1400940",
+      "title": "泥面人",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1101412",
+      "title": "坠落2：死点",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1377237",
+      "title": "护肝人",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1032863",
+      "title": "爱情假说",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1300968",
+      "title": "饥饿游戏：收获日出",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1765072",
+      "title": "一切如你所见",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1148365",
+      "title": "火柴盒大电影",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-977942",
+      "title": "起义",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1248832",
+      "title": "挖掘者",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1381071",
+      "title": "哥斯拉-0.0",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1288069",
+      "title": "登峰传奇：丹增诺盖",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1422041",
+      "title": "黑球",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1465063",
+      "title": "忘却之岛",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1567605",
+      "title": "寒夜怪谈",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1329016",
+      "title": "托尼",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1595124",
+      "title": "童话继姐妹",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1401459",
+      "title": "峡湾",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1458300",
+      "title": "蚊子杯：最后一役",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1503762",
+      "title": "理智与情感",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1255833",
+      "title": "鲸口脱险",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1596275",
+      "title": "假面恋人：换档追爱",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1755291",
+      "title": "附带伤亡",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1412795",
+      "title": "不速之母",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1280115",
+      "title": "海豹小子",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1195803",
+      "title": "编个丈夫",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1307373",
+      "title": "废人",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1780005",
+      "title": "抗击飓风",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1302904",
+      "title": "魔法情缘",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1074074",
+      "title": "所爱之人",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-791523",
+      "title": "荒野丛林",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1286656",
+      "title": "我演洛奇",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1464883",
+      "title": "总统的蛋糕",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-891621",
+      "title": "野马九号",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1607127",
+      "title": "一击3：最后一击",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1458857",
+      "title": "只要活下去",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1595481",
+      "title": "在家消失的女孩：伊丽莎白·斯马特绑架案",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1443940",
+      "title": "真理与背叛",
+      "year": 2025,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1400336",
+      "title": "拜见岳父大人4",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1428226",
+      "title": "Hasta el Fin del Mundo",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1515615",
+      "title": "吻易情难",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1061798",
+      "title": "吉姆皇后",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1497463",
+      "title": "我们未曾有过的",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1437696",
+      "title": "故土",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1366906",
+      "title": "门禁惊魂",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1083637",
+      "title": "神秘森林传说: 第一章",
+      "year": 2025,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1482547",
+      "title": "滑索惊魂",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-880067",
+      "title": "悬命琴师",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1442669",
+      "title": "电动维纳斯",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1313229",
+      "title": "尼诺",
+      "year": 2025,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1483525",
+      "title": "可能的爱",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1637319",
+      "title": "汉娜·蒙塔娜20周年特辑",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1470424",
+      "title": "追凶游戏",
+      "year": 2025,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1610413",
+      "title": "最后的冒险：《怪奇物语》第五季幕后",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1471168",
+      "title": "巴雷达：灭门凶案",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1418582",
+      "title": "一直在这里",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1397485",
+      "title": "互爱女孩",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1585239",
+      "title": "夜店小子",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1363387",
+      "title": "糖精",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1496696",
+      "title": "育种师",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1187326",
+      "title": "考古奇兵4：木乃伊神灯",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-1339588",
+      "title": "寻找艾米丽",
+      "year": 2026,
+      "mediaType": "movie"
+    },
+    {
+      "id": "tmdb-tv-288673",
+      "title": "魔女嘉莉",
+      "year": 2026,
+      "mediaType": "series"
+    },
+    {
+      "id": "tmdb-tv-213562",
+      "title": "水晶湖",
+      "year": 2026,
+      "mediaType": "series"
+    },
+    {
+      "id": "tmdb-tv-213375",
+      "title": "幻视任务",
+      "year": 2026,
+      "mediaType": "series"
+    },
+    {
+      "id": "tmdb-tv-291507",
+      "title": "青春共体",
+      "year": 2026,
+      "mediaType": "series"
+    },
+    {
+      "id": "tmdb-tv-312359",
+      "title": "龙珠超：比鲁斯",
+      "year": 2026,
+      "mediaType": "series"
+    },
+    {
+      "id": "tmdb-tv-284833",
+      "title": "降世神通：七净土",
+      "year": 2026,
+      "mediaType": "series"
+    },
+    {
+      "id": "tmdb-tv-279246",
+      "title": "再婚皇后",
+      "year": 2026,
+      "mediaType": "series"
+    },
+    {
+      "id": "tmdb-tv-287238",
+      "title": "狂怒追缉",
+      "year": 2026,
+      "mediaType": "series"
+    },
+    {
+      "id": "tmdb-tv-289517",
+      "title": "末路兼职",
+      "year": 2026,
+      "mediaType": "series"
+    },
+    {
+      "id": "tmdb-tv-258165",
+      "title": "伊甸之东",
+      "year": 2026,
+      "mediaType": "series"
+    },
+    {
+      "id": "tmdb-tv-273977",
+      "title": "莎拉的真伪人生",
+      "year": 2026,
+      "mediaType": "series"
+    },
+    {
+      "id": "tmdb-tv-254420",
+      "title": "艾丽",
+      "year": 2026,
+      "mediaType": "series"
+    },
+    {
+      "id": "tmdb-tv-235685",
+      "title": "潘德拉贡：梅林的崛起",
+      "year": 2026,
+      "mediaType": "series"
+    },
+    {
+      "id": "tmdb-tv-303745",
+      "title": "我的有罪之人",
+      "year": 2026,
+      "mediaType": "series"
+    },
+    {
+      "id": "tmdb-tv-281281",
+      "title": "GIGN：精英部队",
+      "year": 2026,
+      "mediaType": "series"
+    },
+    {
+      "id": "tmdb-tv-284838",
+      "title": "紧急呼救：纳什维尔",
+      "year": 2025,
+      "mediaType": "series"
+    },
+    {
+      "id": "tmdb-tv-247732",
+      "title": "海军罪案调查处：欧洲喋血篇",
+      "year": 2025,
+      "mediaType": "series"
+    },
+    {
+      "id": "tmdb-tv-252107",
+      "title": "星城",
+      "year": 2026,
+      "mediaType": "series"
+    }
+  ],
+  "rejected": 4,
+  "failures": []
+}
