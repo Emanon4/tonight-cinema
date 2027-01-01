@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-13T17:36:23.755Z",
-  "checked": 620,
-  "runtimes": 4,
-  "overviews": 19,
+  "generatedAt": "2027-01-01T10:36:05.434Z",
+  "checked": 597,
+  "runtimes": 1,
+  "overviews": 10,
   "enriched": 0,
-  "stillMissingRuntime": 22,
-  "stillMissingChinese": 588,
-  "failures": []
+  "stillMissingRuntime": 21,
+  "stillMissingChinese": 578,
+  "failures": [
+    {
+      "id": "tmdb-38602",
+      "error": "TMDB HTTP 404"
+    }
+  ]
 }
